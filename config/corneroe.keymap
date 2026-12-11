@@ -39,13 +39,13 @@ encoder_scroll: encoder_scroll {
 encoder_hue: encoder_hue {
     compatible = "zmk,behavior-sensor-rotate";
     #sensor-binding-cells = <0>;
-    bindings = <&rgb_ug RGB_HUD &rgb_ug RGB_HUI>;
+    bindings = <&rgb_ug RGB_HUD>, <&rgb_ug RGB_HUI>;
 };
 
 encoder_brightness: encoder_brightness {
     compatible = "zmk,behavior-sensor-rotate";
     #sensor-binding-cells = <0>;
-    bindings = <&rgb_ug RGB_BRD &rgb_ug RGB_BRI>;
+    bindings = <&rgb_ug RGB_BRD>, <&rgb_ug RGB_BRI>;
 };
 
         /* SAP transaction macros */
