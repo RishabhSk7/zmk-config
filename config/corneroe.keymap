@@ -18,35 +18,35 @@
          * Physical encoder direction is reversed on this board.
          * Binding order is therefore swapped.
          */
-        encoder_volume: encoder_volume {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&kp C_VOL_DN>, <&kp C_VOL_UP>;
-        };
+encoder_volume: encoder_volume {
+    compatible = "zmk,behavior-sensor-rotate";
+    #sensor-binding-cells = <0>;
+    bindings = <&kp C_VOL_DN &kp C_VOL_UP>;
+};
 
-        encoder_cursor: encoder_cursor {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&kp RIGHT>, <&kp LEFT>;
-        };
+encoder_cursor: encoder_cursor {
+    compatible = "zmk,behavior-sensor-rotate";
+    #sensor-binding-cells = <0>;
+    bindings = <&kp RIGHT &kp LEFT>;
+};
 
-        encoder_scroll: encoder_scroll {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
-        };
+encoder_scroll: encoder_scroll {
+    compatible = "zmk,behavior-sensor-rotate";
+    #sensor-binding-cells = <0>;
+    bindings = <&msc SCRL_DOWN &msc SCRL_UP>;
+};
 
-        encoder_hue: encoder_hue {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&rgb_ug RGB_HUD>, <&rgb_ug RGB_HUI>;
-        };
+encoder_hue: encoder_hue {
+    compatible = "zmk,behavior-sensor-rotate";
+    #sensor-binding-cells = <0>;
+    bindings = <&rgb_ug RGB_HUD &rgb_ug RGB_HUI>;
+};
 
-        encoder_brightness: encoder_brightness {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&rgb_ug RGB_BRD>, <&rgb_ug RGB_BRI>;
-        };
+encoder_brightness: encoder_brightness {
+    compatible = "zmk,behavior-sensor-rotate";
+    #sensor-binding-cells = <0>;
+    bindings = <&rgb_ug RGB_BRD &rgb_ug RGB_BRI>;
+};
 
         /* SAP transaction macros */
         sap_se18: sap_se18 {
